@@ -1,0 +1,45 @@
+{
+  "name": "ai-agent-memory-service",
+  "version": "1.0.0",
+  "description": "Long-term memory service for AI agents with semantic search",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "memory-cli": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "cli": "tsx src/cli.ts",
+    "test": "vitest"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "memory",
+    "long-term",
+    "semantic-search",
+    "memgpt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.1",
+    "better-sqlite3": "^9.4.3",
+    "yaml": "^2.3.4",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/uuid": "^9.0.8",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.1",
+    "vitest": "^1.3.1"
+  }
+}
